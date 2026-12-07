@@ -37,7 +37,7 @@ gem "anthropic", "~> 2.3"
 # pgvector (colonne embedding des souvenirs, recherche par sens plus tard)
 gem "neighbor"
 # French dates, numbers and validation messages
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 gem "stripe"
 
 group :development, :test do
